@@ -35,6 +35,15 @@ export const BKO_SUNSET_PARK_FUND_ADVISORY_202611 = {
   endsAt: "2026-12-22T00:00:00-05:00",
 };
 
+// Updated Brooklyn Org creative supplied Dec 18; replace the old deadline artwork.
+// Current month runs through Dec 26; renewed term ends Jan 26, before the Feb 1 application deadline.
+export const BKO_SUNSET_PARK_FUND_ADVISORY_202612 = {
+  id: "bko_sunset_park_fund_advisory_202612",
+  hrefByLang: BKO_SUNSET_PARK_FUND_ADVISORY_202611.hrefByLang,
+  startsAt: "2026-12-18T00:00:00-05:00",
+  endsAt: "2027-01-27T00:00:00-05:00",
+};
+
 export const useCampaignActive = ({ startsAt, endsAt }) => {
   const [now, setNow] = useState(() => Date.now());
 
