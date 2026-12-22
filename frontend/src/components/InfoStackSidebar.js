@@ -28,7 +28,7 @@ import localReachZH from "../assets/outreach/localreach-zh.svg";
 import useInfoView from "../utils/useInfoView";
 import { logInfoClick } from "../utils/infoEvents";
 
-const STRIPE_SUBSCRIBE_URL = "https://buy.stripe.com/bJe6oHaAbgFH8yEeL7bQY0m";
+const STRIPE_SUBSCRIBE_URL = "https://buy.stripe.com/8x29AT23Fbln3ekdH3bQY0n";
 
 const VENMO_URL =
   "https://www.paypal.com/qrcodes/venmocs/27e4b8c5-829d-4347-b684-46e3983b8c4f?created=1765840714&printed=true";
