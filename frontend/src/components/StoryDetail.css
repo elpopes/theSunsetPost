@@ -71,6 +71,16 @@
   line-height: 1.6;
 }
 
+.story-detail__content a[href] {
+  color: #771000;
+  text-decoration: none;
+}
+
+.story-detail__content a[href]:hover,
+.story-detail__content a[href]:focus-visible {
+  text-decoration: underline;
+}
+
 .story-detail__content p {
   margin-bottom: 1.2em;
 }
