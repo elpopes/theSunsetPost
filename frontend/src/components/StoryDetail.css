@@ -85,6 +85,18 @@
   margin-bottom: 1.2em;
 }
 
+/* Keep block quotations distinct without shrinking readable text on phones. */
+.story-detail__content blockquote {
+  box-sizing: border-box;
+  margin: 1.2em 0;
+  border-inline-start: 3px solid #771000;
+  padding-inline-start: clamp(0.625rem, 2vw, 1.25rem);
+}
+
+.story-detail__content blockquote > p:last-child {
+  margin-bottom: 0;
+}
+
 .story-detail__content ul,
 .story-detail__content ol {
   margin: 0 0 1.2em 0;
