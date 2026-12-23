@@ -24,7 +24,7 @@ import venmoSmartZh from "../assets/outreach/Venmo-Smartreach-Zh.png";
 import useInfoView from "../utils/useInfoView";
 import { logInfoClick } from "../utils/infoEvents";
 
-const SUBSCRIPTION_LINK = "https://buy.stripe.com/8x29AT23Fbln3ekdH3bQY0n";
+const SUBSCRIPTION_LINK = "https://buy.stripe.com/aFa4gz0G97L0f1Xgs897G00";
 
 const VENMO_LINK =
   "https://www.paypal.com/qrcodes/venmocs/27e4b8c5-829d-4347-b684-46e3983b8c4f?created=1765840714&printed=true";
