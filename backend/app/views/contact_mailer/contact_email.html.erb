@@ -1,4 +1,13 @@
 <p><strong>Name:</strong> <%= h(@name) %></p>
 <p><strong>Email:</strong> <%= h(@email) %></p>
+<% if @organization.present? %>
+  <p><strong>Organization:</strong> <%= h(@organization) %></p>
+<% end %>
+<% if @interest.present? %>
+  <p><strong>Interest:</strong> <%= h(@interest) %></p>
+<% end %>
+<% if @consent %>
+  <p><strong>Publication permission:</strong> The submitter has agreed to named publication and minor edits for clarity without changing the meaning.</p>
+<% end %>
 <p><strong>Message:</strong></p>
 <p><%= simple_format(h(@message)) %></p>

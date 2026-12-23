@@ -1,5 +1,14 @@
 Name: <%= @name %>
 Email: <%= @email %>
+<% if @organization.present? -%>
+Organization: <%= @organization %>
+<% end -%>
+<% if @interest.present? -%>
+Interest: <%= @interest %>
+<% end -%>
+<% if @consent -%>
+Publication permission: The submitter has agreed to named publication and minor edits for clarity without changing the meaning.
+<% end -%>
 
 Message:
 <%= @message %>

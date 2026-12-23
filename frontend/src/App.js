@@ -20,6 +20,7 @@ import SignUpForm from "./components/SignUpForm";
 import LoginForm from "./components/LoginForm";
 import PostForm from "./components/PostForm";
 import ContactForm from "./components/ContactForm";
+import { INQUIRY_PATHS } from "./components/inquiryPages";
 import About from "./components/About";
 import Footer from "./components/Footer";
 import LanguageHandler from "./components/LanguageHandler";
@@ -146,6 +147,14 @@ const AppRoutes = () => {
             </MainLayout>
           }
         />
+        {INQUIRY_PATHS.map((kind) => (
+          <Route key={kind} path={`/:lang/${kind}`} element={
+            <MainLayout>
+              <LanguageHandler />
+              <ContactForm kind={kind} />
+            </MainLayout>
+          } />
+        ))}
         <Route
           path="/:lang/signup"
           element={

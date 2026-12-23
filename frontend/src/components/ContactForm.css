@@ -1,112 +1,164 @@
 .contact-form-container {
-  max-width: 600px;
+  max-width: 680px;
+  min-width: 0;
+  box-sizing: border-box;
   margin: 0 auto;
-  padding: 20px;
+  padding: clamp(16px, 3vw, 28px);
   background-color: #f9f9f9;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   font-family: Arial, sans-serif;
 }
-
-h2 {
+.contact-form-container.inquiry-page { max-width: 760px; }
+.contact-form-container h1 {
   text-align: center;
-  font-size: clamp(1.8rem, 5vw, 2rem);
+  font-size: clamp(1.5rem, 4vw, 2rem);
   color: #771000;
-  margin-bottom: 15px;
+  margin: 0 0 16px;
 }
-
-.welcome-text,
-.recruitment-text {
+.contact-form-container .welcome-text,
+.contact-form-container .recruitment-text {
   text-align: center;
-  margin-bottom: 10px;
-  font-size: clamp(0.9rem, 3vw, 1rem);
+  margin-bottom: 14px;
+  font-size: 1rem;
   color: #333;
 }
-
-.recruitment-text {
-  font-weight: bold;
-  color: #555;
+.contact-form-container.inquiry-page .welcome-text { text-align: left; }
+.contact-form-container .recruitment-text { font-weight: bold; color: #555; }
+.contact-form-container p { line-height: 1.55; }
+.contact-form-container .inquiry-context { color: #333; }
+.contact-form-container .inquiry-direct { margin-top: 14px; }
+.contact-form-container .inquiry-direct a,
+.contact-form-container .inquiry-links a {
+  color: #771000;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
-
+.contact-form-container .inquiry-direct a:hover,
+.contact-form-container .inquiry-links a:hover { color: #a32800; }
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 12px;
 }
-
-.contact-form label {
-  font-size: clamp(0.85rem, 2.5vw, 1rem);
-  font-weight: bold;
-  color: #444;
-}
-
-.contact-form input,
-.contact-form textarea {
+.inquiry-page .contact-form { margin-top: 20px; }
+.contact-form label { font-size: 1rem; font-weight: bold; color: #444; }
+.contact-form input:not([type="checkbox"]),
+.contact-form textarea,
+.contact-form select {
   display: block;
   width: 100%;
   max-width: 100%;
+  min-width: 0;
   padding: 10px;
-  font-size: clamp(0.85rem, 2.5vw, 1rem);
-  border: 1px solid #ddd;
+  font: inherit;
+  font-size: 1rem;
+  border: 1px solid #bcbcbc;
   border-radius: 5px;
-  outline: none;
-  transition: border-color 0.2s ease-in-out;
+  background: #fff;
   box-sizing: border-box;
   margin: 0;
 }
-
-.contact-form textarea {
-  resize: vertical; /* Restricts resizing to vertical only */
-  height: 42px;
-  min-height: 42px;
+.contact-form textarea { resize: vertical; min-height: 100px; }
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible,
+.contact-form select:focus-visible,
+.contact-form button:focus-visible,
+.inquiry-table-scroll:focus-visible {
+  outline: 2px solid #771000;
+  outline-offset: 2px;
 }
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-  border-color: #771000; /* Highlight effect on focus */
-}
-
+.contact-form .inquiry-consent { display: flex; gap: 10px; align-items: flex-start; font-weight: normal; }
+.contact-form .inquiry-consent input { flex-shrink: 0; width: 20px; height: 20px; accent-color: #771000; }
+.contact-form .inquiry-private { margin: 0; color: #555; font-size: 0.95rem; }
 .contact-form button {
-  padding: 10px 15px;
+  padding: 12px 16px;
+  min-height: 44px;
   background-color: #771000;
   color: #fff;
   border: none;
   border-radius: 5px;
-  font-size: clamp(1rem, 3vw, 1.2rem);
+  font: inherit;
+  font-weight: bold;
   cursor: pointer;
-  transition: background-color 0.3s ease-in-out;
 }
-
-.contact-form button:hover {
-  background-color: #a32800;
+.contact-form button:hover:not(:disabled) { background-color: #a32800; }
+.contact-form button:disabled { opacity: 0.65; cursor: wait; }
+.contact-form .status-message { text-align: center; font-size: 1rem; color: #276749; margin: 0; }
+.contact-form .status-message.status-error { color: #9c2416; }
+.inquiry-links { margin: 22px 0; border-top: 1px solid #ccc; padding-top: 15px; }
+.inquiry-links h2 { text-align: left; font-size: 1.1rem; margin: 0 0 10px; color: #771000; }
+.inquiry-links ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.inquiry-links a { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 0; }
+.inquiry-rates { margin: 20px 0; container-type: inline-size; }
+.inquiry-table-scroll { overflow-x: auto; max-width: 100%; margin: 16px 0; }
+.inquiry-rates table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: white; }
+.inquiry-rates caption { font-weight: bold; text-align: left; padding: 8px 0; color: #771000; }
+.inquiry-rates th, .inquiry-rates td { border: 1px solid #ddd; padding: 9px 8px; text-align: right; white-space: nowrap; }
+.inquiry-rates th { background: #f1ece7; color: #333; }
+.inquiry-rates th[scope="row"] { text-align: left; white-space: normal; min-width: 130px; }
+.inquiry-rates thead th:first-child { text-align: left; }
+.inquiry-rate-cards { display: none; }
+.inquiry-rate-cards h2 {
+  color: #771000;
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 1.35;
+  margin: 18px 0 10px;
 }
-
-.status-message {
-  text-align: center;
-  font-size: clamp(0.85rem, 2.5vw, 1rem);
-  color: #007bff;
+.inquiry-rate-card-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.inquiry-rate-card {
+  border: 1px solid #ded8d2;
+  border-radius: 5px;
+  background: #fff;
+  overflow: hidden;
 }
-
-@media (max-width: 768px) {
-  .contact-form-container {
-    padding: 15px;
+.inquiry-rate-card h3 {
+  margin: 0;
+  padding: 10px 12px;
+  color: #333;
+  background: #f1ece7;
+  border-bottom: 1px solid #ded8d2;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.inquiry-rate-card dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 2px 12px;
+  gap: 0 14px;
+}
+.inquiry-rate-card dl > div { padding: 9px 0; }
+.inquiry-rate-card dl > div:nth-child(n+3) { border-top: 1px solid #e6e2de; }
+.inquiry-rate-card dt { color: #555; font-size: 0.9rem; line-height: 1.35; }
+.inquiry-rate-card dd {
+  margin: 3px 0 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #222;
+}
+.inquiry-rate-card-digital { margin-bottom: 14px; }
+.inquiry-rate-card-digital dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 8px; }
+.inquiry-rate-card-digital dl > div:nth-child(n+3) { border-top: 0; }
+/* Adapt to the actual width of the newspaper's main column, not just
+   the viewport: the sidebar also affects the available rate-card space. */
+@container (max-width: 590px) {
+  .inquiry-rate-tables { display: none; }
+  .inquiry-rate-cards { display: block; }
+}
+@supports not (container-type: inline-size) {
+  @media (max-width: 720px) {
+    .inquiry-rate-tables { display: none; }
+    .inquiry-rate-cards { display: block; }
   }
-  h2 {
-    font-size: 1.8rem;
-  }
-  .contact-form button {
-    font-size: 1rem;
-  }
 }
-
 @media (max-width: 480px) {
-  .contact-form-container {
-    padding: 10px;
-  }
-  h2 {
-    font-size: 1.5rem;
-  }
-  .contact-form button {
-    font-size: 0.9rem;
-  }
+  .contact-form-container { padding: 14px; border-radius: 5px; }
+  .inquiry-rates th, .inquiry-rates td { padding: 7px 6px; }
+  .inquiry-links ul { flex-direction: column; }
+  .inquiry-links ul { gap: 0; }
+  .inquiry-links a { min-height: 44px; }
 }

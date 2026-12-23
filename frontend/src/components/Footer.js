@@ -4,6 +4,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { logout } from "../features/auth/authSlice";
+import { INQUIRY_PATHS } from "./inquiryPages";
 import "./Footer.css";
 
 const Footer = () => {
@@ -88,11 +89,11 @@ const Footer = () => {
         <div className="footer__column">
           <h2 className="footer__heading">{t("Contact_Us")}</h2>
           <ul>
-            <li>
-              <Link to={`/${i18n.language}/contact`}>
-                {t("Advertise with Us")}
-              </Link>
-            </li>
+            {INQUIRY_PATHS.map((path) => (
+              <li key={path}>
+                <Link to={`/${i18n.language}/${path}/`}>{t(`inquiry_pages.pages.${path}.title`)}</Link>
+              </li>
+            ))}
             <li>
               <Link to={`/${i18n.language}/contact`}>
                 {t("Post in Classifieds")}
@@ -100,11 +101,6 @@ const Footer = () => {
             </li>
             <li>
               <Link to={`/${i18n.language}/contact`}>{t("Careers")}</Link>
-            </li>
-            <li>
-              <Link to={`/${i18n.language}/contact`}>
-                {t("Letters to the Editor")}
-              </Link>
             </li>
           </ul>
         </div>

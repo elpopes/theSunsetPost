@@ -308,14 +308,14 @@ const InfoStackSidebar = ({ lang }) => {
 
       <div className="info-space" ref={houseRef}>
         <Link
-          to={`/${lang}/contact`}
+          to={`/${lang}/advertise/`}
           onClick={() =>
             logInfoClick({
               slot: "sidebar_info_house",
               info_id: "localreach",
               lng: lang,
               path,
-              dest: `/${lang}/contact`,
+              dest: `/${lang}/advertise/`,
             })
           }
         >
@@ -332,7 +332,7 @@ const InfoStackSidebar = ({ lang }) => {
       </div>
 
       <p className="info-link">
-        <Link to={`/${lang}/contact`}>
+        <Link to={`/${lang}/sponsorship/`}>
           {t("Contact us to feature your message")}
         </Link>
       </p>

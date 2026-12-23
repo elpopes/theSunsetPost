@@ -135,5 +135,86 @@
         "edit": "Editar",
         "delete": "Eliminar",
         "confirmDelete": "¿Eliminar este clasificado? Esta acción no se puede deshacer."
+    },
+    "inquiry_pages": {
+        "directory": "Otras formas de participar",
+        "direct": "También puedes escribirnos directamente a",
+        "org": "Organización o negocio (opcional)",
+        "interest": "Me interesa",
+        "choose": "Selecciona una opción",
+        "letter": "Tu carta",
+        "consent": "Autorizo al Sunset Post a publicar mi carta con mi nombre y hacer cambios menores para mayor claridad, sin alterar su sentido.",
+        "private": "No publicaremos tu correo electrónico. El envío de una carta no garantiza su publicación.",
+        "rates": {
+            "print": "Tarifas de publicidad impresa (USD)",
+            "size": "Tamaño",
+            "issues": [
+                "1 edición",
+                "3 ediciones",
+                "6 ediciones",
+                "12 ediciones"
+            ],
+            "formats": [
+                "Página completa (10 × 16 pulg.)",
+                "Media página (10 × 8 pulg.)",
+                "Cuarto de página (5 × 8 pulg.)",
+                "Octavo de página (5 × 4 pulg.)"
+            ],
+            "digital": "Tarifas de publicidad en el sitio web (USD)",
+            "periods": [
+                "1 mes",
+                "6 meses",
+                "12 meses"
+            ],
+            "package": "Incluye espacios rotativos en la barra lateral de escritorio y en el banner para móviles.",
+            "discount": "¿Tienes un pequeño negocio local? Pregúntanos por nuestro descuento para negocios del vecindario.",
+            "phone": "Teléfono comercial"
+        },
+        "pages": {
+            "advertise": {
+                "title": "Anúnciate con nosotros",
+                "intro": "Llega a los lectores de Sunset Park a través de nuestro periódico mensual gratuito y nuestro sitio web trilingüe. Consulta nuestras tarifas estándar de publicidad impresa y digital.",
+                "context": "Damos la bienvenida a negocios y organizaciones locales. La publicidad no influye en nuestra cobertura editorial independiente.",
+                "message": "Cuéntanos sobre tu negocio, el espacio que te interesa y las fechas.",
+                "options": {
+                    "print": "Edición impresa",
+                    "website": "Sitio web",
+                    "both": "Edición impresa y sitio web",
+                    "discuss": "Quisiera conversar sobre las opciones"
+                }
+            },
+            "sponsorship": {
+                "title": "Oportunidades de patrocinio",
+                "intro": "Apoya el periodismo independiente y gratuito en inglés, español y chino. Tu patrocinio nos ayuda a cubrir Sunset Park, formar a quienes cuentan las historias del vecindario y mantener la edición impresa al alcance de todos.",
+                "context": "Puedes patrocinar nuestro trabajo con o sin un espacio de reconocimiento en el periódico o en el sitio web. El patrocinio es independiente de la cobertura editorial; no ofrecemos cobertura favorable a cambio de apoyo.",
+                "message": "Cuéntanos sobre tu organización o el trabajo que te gustaría apoyar.",
+                "options": {
+                    "general": "Apoyo general (sin espacio de reconocimiento)",
+                    "print": "Reconocimiento en la edición impresa",
+                    "website": "Reconocimiento en el sitio web",
+                    "both": "Reconocimiento impreso y digital",
+                    "discuss": "Quisiera conversar sobre las opciones"
+                }
+            },
+            "partnerships": {
+                "title": "Colabora con nosotros",
+                "intro": "El Sunset Post trabaja con escuelas y organizaciones comunitarias locales para ayudar a los vecinos a contar sus propias historias. Desde alumnos de primaria hasta estudiantes universitarios de periodismo y adultos mayores, creemos que todos tienen una historia que merece ser contada.",
+                "context": "Colabora con nosotros en un taller de narración, un proyecto de periodismo estudiantil o mentoría, o un proyecto de contenidos en conjunto. También puedes ayudarnos a llevar la edición impresa gratuita a más vecinos ofreciéndola en tu establecimiento.",
+                "message": "Cuéntanos sobre tu organización y cómo te gustaría colaborar con nosotros.",
+                "options": {
+                    "workshop": "Organizar o colaborar en un taller",
+                    "mentorship": "Periodismo estudiantil o mentoría",
+                    "content": "Proyecto de contenidos en conjunto",
+                    "distribution": "Ofrecer o distribuir la edición impresa",
+                    "other": "Otra forma de colaboración"
+                }
+            },
+            "letters-to-the-editor": {
+                "title": "Cartas al editor",
+                "intro": "Queremos escuchar a nuestros vecinos. Comparte tu perspectiva sobre un tema que afecta a Sunset Park, responde a algo que hayamos publicado o cuéntanos qué tienes en mente.",
+                "context": "Recibimos cartas en inglés, español y chino. Escribe con tus propias palabras e incluye tu nombre y un correo electrónico donde podamos contactarte.",
+                "message": "Escribe tu carta aquí."
+            }
+        }
     }
-  }
+}

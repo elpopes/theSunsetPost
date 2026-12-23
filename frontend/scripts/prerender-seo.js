@@ -266,6 +266,10 @@ function staticPageBody(lang, page, locales) {
     const copy = locales[lang]?.contact_page || {};
     return `<main data-seo-prerender="true"><h1>${escapeHtml(copy.title || PAGE_COPY[lang].contact[0])}</h1>${copy.welcome_text ? `<p>${escapeHtml(copy.welcome_text)}</p>` : ''}${copy.recruitment_text ? `<p>${escapeHtml(copy.recruitment_text)}</p>` : ''}</main>`;
   }
+  const inquiryCopy = locales[lang]?.inquiry_pages?.pages?.[page];
+  if (inquiryCopy) {
+    return `<main data-seo-prerender="true"><h1>${escapeHtml(inquiryCopy.title)}</h1><p>${escapeHtml(inquiryCopy.intro)}</p><p>${escapeHtml(inquiryCopy.context)}</p></main>`;
+  }
   const classifiedCopy = locales[lang]?.classifieds || {};
   return `<main data-seo-prerender="true"><h1>${escapeHtml(classifiedCopy.title || PAGE_COPY[lang].classifieds[0])}</h1><p>${escapeHtml(classifiedCopy.description || PAGE_COPY[lang].classifieds[1])}</p></main>`;
 }
@@ -317,8 +321,11 @@ async function main() {
     }, homeBody(lang, stories)));
     written += 1;
 
-    for (const page of ['about', 'contact', 'classifieds']) {
-      const [title, description] = PAGE_COPY[lang][page];
+    for (const page of ['about', 'contact', 'classifieds', ...Object.keys(locales[lang].inquiry_pages.pages)]) {
+      const inquiry = locales[lang].inquiry_pages.pages[page];
+      const [title, description] = inquiry
+        ? [`${inquiry.title} | The Sunset Post`, inquiry.intro]
+        : PAGE_COPY[lang][page];
       writeRoute(`${lang}/${page}`, renderPage(template, {
         lang, title, description,
         canonical: routeUrl(lang, page),
