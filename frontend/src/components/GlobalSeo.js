@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet";
 import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { normalizeSeoLanguage } from "./SeoHead";
+import { INQUIRY_PATHS } from "./inquiryPages";
 
 const SITE_URL = "https://www.sunsetpost.org";
 const LANGUAGES = ["en", "es", "zh"];
@@ -68,7 +69,7 @@ const localizedUrl = (language, path) => {
 
 const GlobalSeo = () => {
   const location = useLocation();
-  const { i18n } = useTranslation();
+  const { i18n, t } = useTranslation();
   const language = normalizeSeoLanguage(i18n.resolvedLanguage || i18n.language);
   const path = withoutLanguagePrefix(location.pathname);
   const copy = COPY[language];
@@ -85,6 +86,10 @@ const GlobalSeo = () => {
   } else if (path === "/contact") {
     title = copy.contactTitle;
     description = copy.contactDescription;
+  } else if (INQUIRY_PATHS.includes(path.slice(1))) {
+    const key = `inquiry_pages.pages.${path.slice(1)}`;
+    title = `${t(`${key}.title`, { lng: language })} | The Sunset Post`;
+    description = t(`${key}.intro`, { lng: language });
   }
 
   const canonical = localizedUrl(language, path);

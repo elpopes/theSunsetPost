@@ -180,7 +180,7 @@ const InfoBlockMobile = ({ lang }) => {
       )}
 
       <p className="info-link">
-        <Link to={`/${lang}/contact`}>
+        <Link to={`/${lang}/sponsorship/`}>
           {t("Contact us to feature your message")}
         </Link>
       </p>

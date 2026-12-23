@@ -89,9 +89,13 @@ const Footer = () => {
           <h2 className="footer__heading">{t("Contact_Us")}</h2>
           <ul>
             <li>
-              <Link to={`/${i18n.language}/contact`}>
-                {t("Advertise with Us")}
-              </Link>
+              <Link to={`/${i18n.language}/advertise/`}>{t("Advertise with Us")}</Link>
+            </li>
+            <li>
+              <Link to={`/${i18n.language}/sponsorship/`}>{t("inquiry_pages.pages.sponsorship.title")}</Link>
+            </li>
+            <li>
+              <Link to={`/${i18n.language}/partnerships/`}>{t("inquiry_pages.pages.partnerships.title")}</Link>
             </li>
             <li>
               <Link to={`/${i18n.language}/contact`}>
@@ -102,7 +106,7 @@ const Footer = () => {
               <Link to={`/${i18n.language}/contact`}>{t("Careers")}</Link>
             </li>
             <li>
-              <Link to={`/${i18n.language}/contact`}>
+              <Link to={`/${i18n.language}/letters-to-the-editor/`}>
                 {t("Letters to the Editor")}
               </Link>
             </li>

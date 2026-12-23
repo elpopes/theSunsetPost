@@ -9,6 +9,9 @@ class SitemapsController < ApplicationController
       add_url(urls, "/#{language}")
       add_url(urls, "/#{language}/about")
       add_url(urls, "/#{language}/contact")
+      %w[advertise sponsorship partnerships letters-to-the-editor].each do |page|
+        add_url(urls, "/#{language}/#{page}")
+      end
     end
 
     Story.includes(:story_translations).find_each do |story|

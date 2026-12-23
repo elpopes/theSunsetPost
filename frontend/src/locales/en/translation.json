@@ -143,6 +143,86 @@
         "edit": "Edit",
         "delete": "Delete",
         "confirmDelete": "Delete this classified? This cannot be undone."
+    },
+    "inquiry_pages": {
+        "directory": "Other ways to get involved",
+        "direct": "You can also email us directly at",
+        "org": "Organization or business (optional)",
+        "interest": "I'm interested in",
+        "choose": "Select an option",
+        "letter": "Your letter",
+        "consent": "I give the Sunset Post permission to publish my letter with my name and make minor edits for clarity without changing its meaning.",
+        "private": "Your email will not be published. Submission does not guarantee publication.",
+        "rates": {
+            "print": "Print placement rates (USD)",
+            "size": "Size",
+            "issues": [
+                "1 issue",
+                "3 issues",
+                "6 issues",
+                "12 issues"
+            ],
+            "formats": [
+                "Full page (10 × 16 in.)",
+                "Half page (10 × 8 in.)",
+                "Quarter page (5 × 8 in.)",
+                "Eighth page (5 × 4 in.)"
+            ],
+            "digital": "Website placement rates (USD)",
+            "periods": [
+                "1 month",
+                "6 months",
+                "12 months"
+            ],
+            "package": "Includes desktop sidebar and mobile banner placements in rotation.",
+            "discount": "Are you a local small business? Ask us about our neighborhood business discount.",
+            "phone": "Business phone"
+        },
+        "pages": {
+            "advertise": {
+                "title": "Advertise with us",
+                "intro": "Reach Sunset Park readers through our free monthly newspaper and trilingual website. Our standard print and website placement rates are below.",
+                "context": "We welcome local businesses and organizations. Advertising does not influence our independent editorial coverage.",
+                "message": "Tell us about your business, preferred placement, and timing.",
+                "options": {
+                    "print": "Print",
+                    "website": "Website",
+                    "both": "Print and website",
+                    "discuss": "I'd like to discuss options"
+                }
+            },
+            "sponsorship": {
+                "title": "Sponsorship opportunities",
+                "intro": "Support free, independent journalism in English, Spanish and Chinese. Your sponsorship helps us cover Sunset Park, train neighborhood storytellers and keep the print edition accessible to everyone.",
+                "context": "Sponsor our work with or without recognition placements in the print edition or on our website. Sponsorship is separate from editorial coverage; we do not offer favorable reporting in exchange for support.",
+                "message": "Tell us about your organization or the work you'd like to support.",
+                "options": {
+                    "general": "General support (without a placement)",
+                    "print": "Print recognition",
+                    "website": "Website recognition",
+                    "both": "Print and website recognition",
+                    "discuss": "I'd like to discuss options"
+                }
+            },
+            "partnerships": {
+                "title": "Partner with us",
+                "intro": "The Sunset Post works with local schools and community organizations to help neighbors tell their own stories. From elementary school students to college journalism students and older adults, we believe everyone has a story worth telling.",
+                "context": "Partner with us on a storytelling workshop, student journalism or mentorship, a collaborative content project, or help us get the free print edition into more neighbors' hands by carrying it at your location.",
+                "message": "Tell us about your organization and how you'd like to work with us.",
+                "options": {
+                    "workshop": "Host or collaborate on a workshop",
+                    "mentorship": "Student journalism or mentorship",
+                    "content": "Collaborative content project",
+                    "distribution": "Carry or distribute the print edition",
+                    "other": "Other partnership"
+                }
+            },
+            "letters-to-the-editor": {
+                "title": "Letters to the editor",
+                "intro": "We want to hear from our neighbors. Share your perspective on an issue affecting Sunset Park, respond to something we've published or tell us what's on your mind.",
+                "context": "We welcome letters in English, Spanish and Chinese. Please submit your own words and include your name and an email where we can reach you.",
+                "message": "Write your letter here."
+            }
+        }
     }
-    
 }
