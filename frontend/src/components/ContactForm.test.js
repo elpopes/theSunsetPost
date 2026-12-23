@@ -1,7 +1,8 @@
 import React from "react";
-import { render, screen, fireEvent, waitFor } from "@testing-library/react";
+import { render, screen, fireEvent, waitFor, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import ContactForm from "./ContactForm";
+import { PRINT_RATES, WEBSITE_RATES } from "./inquiryPages";
 
 jest.mock("react-i18next", () => ({
   useTranslation: () => ({ t: (key) => key, i18n: { language: "en" } }),
@@ -34,10 +35,29 @@ test("the general contact page links to the four inquiry routes", () => {
 });
 
 test("advertising uses the standard rate card and dedicated contact address", () => {
-  mount("advertise");
-  expect(screen.getByText("$10,000")).toBeTruthy();
-  expect(screen.getByText("$1,200")).toBeTruthy();
+  const { container } = mount("advertise");
+  const tables = container.querySelector(".inquiry-rate-tables");
+  expect(within(tables).getByText("$10,000")).toBeTruthy();
+  expect(within(tables).getByText("$1,200")).toBeTruthy();
   expect(screen.getByText("ads@sunsetpost.org").getAttribute("href")).toBe("mailto:ads@sunsetpost.org");
+});
+
+test("mobile rate cards label every approved price just as the desktop tables do", () => {
+  const { container } = mount("advertise");
+  const cards = [...container.querySelectorAll(".inquiry-rate-card-list .inquiry-rate-card")];
+  expect(cards).toHaveLength(PRINT_RATES.length);
+  cards.forEach((card, i) => {
+    expect(within(card).getByText(`inquiry_pages.rates.formats.${i}`)).toBeTruthy();
+    expect([...card.querySelectorAll("dt")].map(el => el.textContent))
+      .toEqual(PRINT_RATES[i].map((_, j) => `inquiry_pages.rates.issues.${j}`));
+    expect([...card.querySelectorAll("dd")].map(el => el.textContent))
+      .toEqual(PRINT_RATES[i].map(value => "$" + value.toLocaleString("en-US")));
+  });
+  const digital = container.querySelector(".inquiry-rate-card-digital");
+  expect([...digital.querySelectorAll("dt")].map(el => el.textContent))
+    .toEqual(WEBSITE_RATES.map((_, i) => `inquiry_pages.rates.periods.${i}`));
+  expect([...digital.querySelectorAll("dd")].map(el => el.textContent))
+    .toEqual(WEBSITE_RATES.map(value => "$" + value.toLocaleString("en-US")));
 });
 
 test("sponsorship can request recognition in both print and website", async () => {

@@ -27,13 +27,22 @@
 .contact-form-container .recruitment-text { font-weight: bold; color: #555; }
 .contact-form-container p { line-height: 1.55; }
 .contact-form-container .inquiry-context { color: #333; }
+.contact-form-container .inquiry-direct { margin-top: 14px; }
 .contact-form-container .inquiry-direct a,
-.contact-form-container .inquiry-links a { overflow-wrap: anywhere; }
+.contact-form-container .inquiry-links a {
+  color: #771000;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.contact-form-container .inquiry-direct a:hover,
+.contact-form-container .inquiry-links a:hover { color: #a32800; }
 .contact-form {
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
+.inquiry-page .contact-form { margin-top: 20px; }
 .contact-form label { font-size: 1rem; font-weight: bold; color: #444; }
 .contact-form input:not([type="checkbox"]),
 .contact-form textarea,
@@ -81,8 +90,8 @@
 .inquiry-links { margin: 22px 0; border-top: 1px solid #ccc; padding-top: 15px; }
 .inquiry-links h2 { text-align: left; font-size: 1.1rem; margin: 0 0 10px; color: #771000; }
 .inquiry-links ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; }
-.inquiry-links a { display: inline-block; padding: 6px 0; }
-.inquiry-rates { margin: 20px 0; }
+.inquiry-links a { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 0; }
+.inquiry-rates { margin: 20px 0; container-type: inline-size; }
 .inquiry-table-scroll { overflow-x: auto; max-width: 100%; margin: 16px 0; }
 .inquiry-rates table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: white; }
 .inquiry-rates caption { font-weight: bold; text-align: left; padding: 8px 0; color: #771000; }
@@ -90,8 +99,66 @@
 .inquiry-rates th { background: #f1ece7; color: #333; }
 .inquiry-rates th[scope="row"] { text-align: left; white-space: normal; min-width: 130px; }
 .inquiry-rates thead th:first-child { text-align: left; }
+.inquiry-rate-cards { display: none; }
+.inquiry-rate-cards h2 {
+  color: #771000;
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 1.35;
+  margin: 18px 0 10px;
+}
+.inquiry-rate-card-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.inquiry-rate-card {
+  border: 1px solid #ded8d2;
+  border-radius: 5px;
+  background: #fff;
+  overflow: hidden;
+}
+.inquiry-rate-card h3 {
+  margin: 0;
+  padding: 10px 12px;
+  color: #333;
+  background: #f1ece7;
+  border-bottom: 1px solid #ded8d2;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.inquiry-rate-card dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 2px 12px;
+  gap: 0 14px;
+}
+.inquiry-rate-card dl > div { padding: 9px 0; }
+.inquiry-rate-card dl > div:nth-child(n+3) { border-top: 1px solid #e6e2de; }
+.inquiry-rate-card dt { color: #555; font-size: 0.9rem; line-height: 1.35; }
+.inquiry-rate-card dd {
+  margin: 3px 0 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #222;
+}
+.inquiry-rate-card-digital { margin-bottom: 14px; }
+.inquiry-rate-card-digital dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 8px; }
+.inquiry-rate-card-digital dl > div:nth-child(n+3) { border-top: 0; }
+/* Adapt to the actual width of the newspaper's main column, not just
+   the viewport: the sidebar also affects the available rate-card space. */
+@container (max-width: 590px) {
+  .inquiry-rate-tables { display: none; }
+  .inquiry-rate-cards { display: block; }
+}
+@supports not (container-type: inline-size) {
+  @media (max-width: 720px) {
+    .inquiry-rate-tables { display: none; }
+    .inquiry-rate-cards { display: block; }
+  }
+}
 @media (max-width: 480px) {
   .contact-form-container { padding: 14px; border-radius: 5px; }
   .inquiry-rates th, .inquiry-rates td { padding: 7px 6px; }
   .inquiry-links ul { flex-direction: column; }
+  .inquiry-links ul { gap: 0; }
+  .inquiry-links a { min-height: 44px; }
 }

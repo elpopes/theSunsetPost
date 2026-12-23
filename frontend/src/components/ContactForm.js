@@ -8,36 +8,66 @@ import { INQUIRY_PAGES, INQUIRY_PATHS, PRINT_RATES, WEBSITE_RATES } from "./inqu
 const EMPTY = { name: "", email: "", message: "", organization: "", interest: "", consent: false };
 const dollars = (value) => "$" + value.toLocaleString("en-US");
 
+// Small screens show each format as a labelled price card instead of
+// requiring readers to pan across a four-column pricing table.
+const RateCard = ({ title, prices, labels, className = "" }) => (
+  <section className={`inquiry-rate-card ${className}`}>
+    {title && <h3>{title}</h3>}
+    <dl>
+      {prices.map((price, i) => (
+        <div key={i}>
+          <dt>{labels[i]}</dt>
+          <dd>{dollars(price)}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+);
+
 const PlacementRates = () => {
   const { t } = useTranslation();
   const rate = (key) => t("inquiry_pages.rates." + key);
+  const issueLabels = PRINT_RATES[0].map((_, i) => rate("issues." + i));
+  const periodLabels = WEBSITE_RATES.map((_, i) => rate("periods." + i));
   return (
     <section className="inquiry-rates">
-      <div className="inquiry-table-scroll" tabIndex={0} aria-label={rate("print")}>
-        <table>
-          <caption>{rate("print")}</caption>
-          <thead>
-            <tr>
-              <th scope="col">{rate("size")}</th>
-              {PRINT_RATES[0].map((_, i) => <th scope="col" key={i}>{rate("issues." + i)}</th>)}
-            </tr>
-          </thead>
-          <tbody>
-            {PRINT_RATES.map((prices, i) => (
-              <tr key={i}>
-                <th scope="row">{rate("formats." + i)}</th>
-                {prices.map((price, j) => <td key={j}>{dollars(price)}</td>)}
+      <div className="inquiry-rate-tables">
+        <div className="inquiry-table-scroll" tabIndex={0} aria-label={rate("print")}>
+          <table>
+            <caption>{rate("print")}</caption>
+            <thead>
+              <tr>
+                <th scope="col">{rate("size")}</th>
+                {issueLabels.map((label, i) => <th scope="col" key={i}>{label}</th>)}
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {PRINT_RATES.map((prices, i) => (
+                <tr key={i}>
+                  <th scope="row">{rate("formats." + i)}</th>
+                  {prices.map((price, j) => <td key={j}>{dollars(price)}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="inquiry-table-scroll" tabIndex={0} aria-label={rate("digital")}>
+          <table>
+            <caption>{rate("digital")}</caption>
+            <thead><tr>{periodLabels.map((label, i) => <th scope="col" key={i}>{label}</th>)}</tr></thead>
+            <tbody><tr>{WEBSITE_RATES.map((price) => <td key={price}>{dollars(price)}</td>)}</tr></tbody>
+          </table>
+        </div>
       </div>
-      <div className="inquiry-table-scroll" tabIndex={0} aria-label={rate("digital")}>
-        <table>
-          <caption>{rate("digital")}</caption>
-          <thead><tr>{WEBSITE_RATES.map((_, i) => <th scope="col" key={i}>{rate("periods." + i)}</th>)}</tr></thead>
-          <tbody><tr>{WEBSITE_RATES.map((price) => <td key={price}>{dollars(price)}</td>)}</tr></tbody>
-        </table>
+      <div className="inquiry-rate-cards">
+        <h2>{rate("print")}</h2>
+        <div className="inquiry-rate-card-list">
+          {PRINT_RATES.map((prices, i) => (
+            <RateCard key={i} title={rate("formats." + i)} prices={prices} labels={issueLabels} />
+          ))}
+        </div>
+        <h2>{rate("digital")}</h2>
+        <RateCard className="inquiry-rate-card-digital" prices={WEBSITE_RATES} labels={periodLabels} />
       </div>
       <p>{rate("package")}</p>
       <p><strong>{rate("discount")}</strong></p>
