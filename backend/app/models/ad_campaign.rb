@@ -63,7 +63,7 @@ class AdCampaign < ApplicationRecord
       name: "Sunset Post subscription",
       advertiser: "The Sunset Post",
       campaign_type: "house",
-      destination_url: "https://buy.stripe.com/8x29AT23Fbln3ekdH3bQY0n"
+      destination_url: "https://buy.stripe.com/aFa4gz0G97L0f1Xgs897G00"
     },
     "venmo" => {
       name: "Support local journalism",
