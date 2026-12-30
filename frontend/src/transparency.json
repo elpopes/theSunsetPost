@@ -13,17 +13,29 @@
         "id": "organization",
         "title": "Our organization",
         "body": [
-          "The Sunset Post, Inc. is a 501(c)(3) nonprofit organization established to support independent, multilingual community journalism. The organization is preparing to assume publishing operations from Sunset Post LLC. We will update this page when the transition is complete."
+          "The Sunset Post is published by The Sunset Post, Inc., a 501(c)(3) nonprofit that independently manages the newspaper’s editorial, print and digital operations."
         ]
       },
       {
         "id": "leadership",
-        "title": "Board of directors and leadership",
-        "body": [
-          "Lorenzo Tijerina — President, founder and Editor in Chief",
-          "Tania Barnes — Secretary",
-          "Gregg Stankewicz — Treasurer",
-          "Charles Velasquez-Witosky edits our Spanish coverage. Jie Er Gan edits our Chinese coverage."
+        "title": "Board of directors",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "President",
+            "bio": "Lorenzo Tijerina is a Sunset Park resident and the founder and editor in chief of the Sunset Post. He started the paper to help neighbors follow local news and share stories in English, Spanish and Chinese."
+          },
+          {
+            "name": "Tania Barnes",
+            "role": "Secretary",
+            "bio": "Tania Barnes is a longtime Sunset Park resident and a senior assistant director in Graduate Enrollment Services at NYU’s Graduate School of Arts and Science. As board secretary, she keeps the minutes of the nonprofit’s meetings."
+          },
+          {
+            "name": "Gregg Stankewicz",
+            "role": "Treasurer",
+            "bio": "Gregg Stankewicz lives in Sunset Park with his family and represents young people as a public defender. In his Sunset Post column, “Slightly Sooty Salad,” he writes about foraging in the neighborhood."
+          }
         ]
       }
     ],
@@ -123,14 +135,6 @@
           ]
         },
         {
-          "id": "transition",
-          "title": "Organizational transition",
-          "body": [
-            "The Sunset Post, Inc. is a 501(c)(3) nonprofit organization established to support independent, multilingual community journalism. The organization is preparing to assume publishing operations from Sunset Post LLC. We will update this page when the transition is complete.",
-            "Lorenzo Tijerina, our editor in chief and the nonprofit’s president, owns Sunset Post LLC. The LLC continues to handle payments on its existing contracts."
-          ]
-        },
-        {
           "id": "financials",
           "title": "Major supporters and financial disclosures",
           "body": [
@@ -154,17 +158,29 @@
         "id": "organization",
         "title": "Nuestra organización",
         "body": [
-          "The Sunset Post, Inc. es una organización sin fines de lucro reconocida bajo la sección 501(c)(3), creada para apoyar el periodismo comunitario independiente y multilingüe. La organización se prepara para asumir las operaciones editoriales y de publicación de Sunset Post LLC. Actualizaremos esta página cuando se complete la transición."
+          "El Sunset Post es una publicación de The Sunset Post, Inc., una organización sin fines de lucro reconocida bajo la sección 501(c)(3) que dirige de forma independiente la redacción y las ediciones impresa y digital del periódico."
         ]
       },
       {
         "id": "leadership",
-        "title": "Junta directiva y equipo de dirección",
-        "body": [
-          "Lorenzo Tijerina — Presidente, fundador y editor en jefe",
-          "Tania Barnes — Secretaria",
-          "Gregg Stankewicz — Tesorero",
-          "Charles Velasquez-Witosky edita los artículos en español y Jie Er Gan, los artículos en chino."
+        "title": "Junta directiva",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "Presidente",
+            "bio": "Lorenzo Tijerina es vecino de Sunset Park, fundador y editor en jefe del Sunset Post. Creó el periódico para que los vecinos pudieran seguir las noticias locales y compartir historias en inglés, español y chino."
+          },
+          {
+            "name": "Tania Barnes",
+            "role": "Secretaria",
+            "bio": "Tania Barnes vive en Sunset Park desde hace años y es subdirectora sénior de servicios de matrícula de posgrado en la Escuela de Posgrado de Artes y Ciencias de la Universidad de Nueva York. Como secretaria de la junta, redacta las actas de las reuniones de la organización."
+          },
+          {
+            "name": "Gregg Stankewicz",
+            "role": "Tesorero",
+            "bio": "Gregg Stankewicz es defensor público de jóvenes y vive con su familia en Sunset Park. También escribe «Slightly Sooty Salad», una columna sobre la recolección de plantas comestibles en el barrio."
+          }
         ]
       }
     ],
@@ -264,14 +280,6 @@
           ]
         },
         {
-          "id": "transition",
-          "title": "Transición organizativa",
-          "body": [
-            "The Sunset Post, Inc. es una organización sin fines de lucro reconocida bajo la sección 501(c)(3), creada para apoyar el periodismo comunitario independiente y multilingüe. La organización se prepara para asumir las operaciones editoriales y de publicación de Sunset Post LLC. Actualizaremos esta página cuando se complete la transición.",
-            "Lorenzo Tijerina, nuestro editor en jefe y presidente de la organización sin fines de lucro, es dueño de Sunset Post LLC. La empresa sigue gestionando los pagos de sus contratos vigentes."
-          ]
-        },
-        {
           "id": "financials",
           "title": "Principales donantes e información financiera",
           "body": [
@@ -295,17 +303,29 @@
         "id": "organization",
         "title": "我们的组织",
         "body": [
-          "The Sunset Post, Inc. 是根据美国税法第 501(c)(3) 条获得免税资格的非营利组织，旨在支持独立的多语种社区新闻。该机构正准备接管 Sunset Post LLC 的出版业务。交接完成后，我们将更新本页面。"
+          "Sunset Post 由非营利机构 The Sunset Post, Inc. 出版。该机构根据美国税法第 501(c)(3) 条获得免税资格，独立负责本报的编辑工作及纸质版和数字版的运营。"
         ]
       },
       {
         "id": "leadership",
-        "title": "董事会及主要负责人",
-        "body": [
-          "Lorenzo Tijerina — 总裁、创办人兼总编辑",
-          "Tania Barnes — 董事会秘书",
-          "Gregg Stankewicz — 财务主管",
-          "Charles Velasquez-Witosky 负责西班牙语编辑工作，Jie Er Gan 负责中文编辑工作。"
+        "title": "董事会",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "董事会主席",
+            "bio": "Lorenzo Tijerina 是 Sunset Park 居民，也是 Sunset Post 的创办人兼总编辑。他创办这份报纸，希望邻居们能用英语、西班牙语和中文了解本地新闻、分享社区故事。"
+          },
+          {
+            "name": "Tania Barnes",
+            "role": "董事会秘书",
+            "bio": "Tania Barnes 在 Sunset Park 居住多年，现任纽约大学文理研究生院研究生入学服务部门高级助理主任。作为董事会秘书，她负责撰写机构的会议记录。"
+          },
+          {
+            "name": "Gregg Stankewicz",
+            "role": "财务主管",
+            "bio": "Gregg Stankewicz 是一名为青少年提供辩护的公设辩护律师，与家人住在 Sunset Park。他还撰写专栏《Slightly Sooty Salad》，介绍如何在社区里采集可食用的植物。"
+          }
         ]
       }
     ],
@@ -402,14 +422,6 @@
           "title": "政府资助",
           "body": [
             "我们可以接受不限制编辑独立性、也不以有利报道作为资助条件的政府资金。我们会披露相关政府资助和利益冲突。"
-          ]
-        },
-        {
-          "id": "transition",
-          "title": "组织交接",
-          "body": [
-            "The Sunset Post, Inc. 是根据美国税法第 501(c)(3) 条获得免税资格的非营利组织，旨在支持独立的多语种社区新闻。该机构正准备接管 Sunset Post LLC 的出版业务。交接完成后，我们将更新本页面。",
-            "本报总编辑兼非营利机构总裁 Lorenzo Tijerina 是 Sunset Post LLC 的所有人。该公司继续处理现有合同的收款事宜。"
           ]
         },
         {

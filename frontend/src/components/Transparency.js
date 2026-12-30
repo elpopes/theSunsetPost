@@ -1,6 +1,7 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, useLocation } from "react-router-dom";
+import { baseURL } from "../config";
 import content from "../transparency.json";
 import "./About.css";
 
@@ -25,6 +26,34 @@ export function PolicyLinks({ current }) {
 
 const email = "editor@sunsetpost.org";
 
+function Board({ people }) {
+  const [authors, setAuthors] = useState([]);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(`${baseURL}/api/authors`, { signal: controller.signal })
+      .then(response => response.ok ? response.json() : [])
+      .then(rows => {
+        if (!controller.signal.aborted && Array.isArray(rows)) setAuthors(rows);
+      })
+      .catch(() => {}); // Bios remain available if portraits cannot load.
+    return () => controller.abort();
+  }, []);
+
+  return people.map(({ name, role, bio }) => {
+    const photo = authors.find(author => author.name === name)?.image_url;
+    return (
+      <article className="board-profile" key={name}>
+        {photo && <img src={photo} alt="" loading="lazy" onError={event => { event.currentTarget.hidden = true; }} />}
+        <div>
+          <h3>{name}</h3>
+          <strong>{role}</strong>
+          <p>{bio}</p>
+        </div>
+      </article>
+    );
+  });
+}
+
 export function Sections({ page = "about" }) {
   const lang = useLanguage();
   const copy = content[lang][page];
@@ -37,9 +66,10 @@ export function Sections({ page = "about" }) {
     }
   }, [hash, sections]);
 
-  return sections.map(({ id, title, body }) => (
+  return sections.map(({ id, title, body, people }) => (
     <section key={id} id={id} className="policy-section">
       <h2>{title}</h2>
+      {people && <Board people={people} />}
       {body.map(paragraph => {
         const [before, after] = paragraph.split(email);
         return (
