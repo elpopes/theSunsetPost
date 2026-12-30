@@ -21,6 +21,7 @@ import LoginForm from "./components/LoginForm";
 import PostForm from "./components/PostForm";
 import ContactForm from "./components/ContactForm";
 import { INQUIRY_PATHS } from "./components/inquiryPages";
+import Transparency, { PolicyLinks, policyPaths } from "./components/Transparency";
 import About from "./components/About";
 import Footer from "./components/Footer";
 import LanguageHandler from "./components/LanguageHandler";
@@ -147,11 +148,20 @@ const AppRoutes = () => {
             </MainLayout>
           }
         />
+        {policyPaths.map(page => (
+          <Route key={page} path={`/:lang/${page}`} element={
+            <MainLayout>
+              <LanguageHandler />
+              <Transparency page={page} />
+            </MainLayout>
+          } />
+        ))}
         {INQUIRY_PATHS.map((kind) => (
           <Route key={kind} path={`/:lang/${kind}`} element={
             <MainLayout>
               <LanguageHandler />
               <ContactForm kind={kind} />
+              {kind === "sponsorship" && <div className="about-page"><PolicyLinks /></div>}
             </MainLayout>
           } />
         ))}

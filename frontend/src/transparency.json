@@ -1,0 +1,533 @@
+{
+  "en": {
+    "about": [
+      {
+        "id": "mission",
+        "title": "Our mission",
+        "body": [
+          "Our mission is to inform and connect the people who live and work in Sunset Park through accessible, independent community journalism. We strive to strengthen civic engagement, amplify underrepresented voices, bridge language barriers and help our neighbors better understand the issues affecting their community.",
+          "Through workshops, mentorship and collaboration with local schools and organizations, we also support the development of the next generation of community journalists and storytellers."
+        ]
+      },
+      {
+        "id": "organization",
+        "title": "Our organization",
+        "body": [
+          "The Sunset Post is published by The Sunset Post, Inc., a 501(c)(3) nonprofit that independently manages the newspaper’s editorial, print and digital operations."
+        ]
+      },
+      {
+        "id": "team",
+        "title": "Editorial and Community Team",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "Editor in Chief",
+            "bio": "Lorenzo Tijerina is a Sunset Park resident and the founder and editor in chief of the Sunset Post. He started the paper to help neighbors follow local news and share stories in English, Spanish and Chinese."
+          },
+          {
+            "name": "Charles Velasquez-Witosky",
+            "role": "Spanish-Language Editor",
+            "bio": "Charles lives in Sunset Park and reports on the neighborhood for the Sunset Post. He edits our Spanish-language coverage and mentors new writers."
+          },
+          {
+            "name": "Jie E.",
+            "role": "Chinese-Language Editor",
+            "bio": "Jie E. reports on Sunset Park for the Sunset Post and edits our Chinese-language coverage. She hopes her reporting helps neighbors understand one another."
+          },
+          {
+            "name": "Adriana Alba",
+            "role": "Communications and Community Director",
+            "bio": "Adriana leads community outreach and builds partnerships with local organizations. She helps neighbors find ways to get involved with the Sunset Post."
+          },
+          {
+            "name": "Willa Odefey",
+            "role": "Newsletter and Fundraising Coordinator",
+            "bio": "Willa puts together our newsletter and coordinates fundraising campaigns that invite readers to support local reporting."
+          }
+        ]
+      },
+      {
+        "id": "leadership",
+        "title": "Board of Directors",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "President",
+            "bio": ""
+          },
+          {
+            "name": "Tania Barnes",
+            "role": "Secretary",
+            "bio": "Tania Barnes is a longtime Sunset Park resident and a senior assistant director in Graduate Enrollment Services at NYU’s Graduate School of Arts and Science."
+          },
+          {
+            "name": "Gregg Stankewicz",
+            "role": "Treasurer",
+            "bio": "Gregg Stankewicz lives in Sunset Park with his family and represents young people as a public defender. In his Sunset Post column, “Slightly Sooty Salad,” he writes about foraging in the neighborhood."
+          }
+        ]
+      }
+    ],
+    "editorial-standards": {
+      "title": "Editorial Standards",
+      "intro": "Our policies on independent reporting, corrections and conflicts of interest.",
+      "sections": [
+        {
+          "id": "independence",
+          "title": "Editorial independence",
+          "body": [
+            "The Sunset Post serves the people who live and work in Sunset Park. Our editorial decisions are guided by the public interest and the needs of our community. Donors, advertisers, sponsors, community partners and other outside parties do not determine what we cover, whom we interview or what we publish. Financial support does not confer a right to review, approve or influence our reporting. We may accept funding to support reporting on particular subjects, provided that the Sunset Post retains full editorial control. Acceptance of support does not imply endorsement of a funder.",
+            "We include these terms in our grant and donor agreements."
+          ]
+        },
+        {
+          "id": "accuracy",
+          "title": "Accuracy and fairness",
+          "body": [
+            "We strive to report accurately, fairly and independently. We seek information from multiple sources, verify factual claims, distinguish established facts from allegations and provide subjects of substantial criticism a reasonable opportunity to respond. We work to preserve the meaning of our reporting and quotations across English, Spanish and Chinese."
+          ]
+        },
+        {
+          "id": "nonpartisanship",
+          "title": "Nonpartisanship",
+          "body": [
+            "The Sunset Post is not affiliated with any political party and does not endorse candidates for public office. Our reporting informs readers about public affairs without advocating for specific political or legislative outcomes. We welcome diverse perspectives through clearly identified opinion pieces and letters to the editor."
+          ]
+        },
+        {
+          "id": "corrections",
+          "title": "Corrections",
+          "body": [
+            "When we make a factual error, we aim to correct it promptly and transparently. Substantive corrections to online stories will be identified with a correction note, and corrections to printed stories will be published in a subsequent edition as appropriate. When an error affects multiple language editions, we will review and correct each affected version. Readers can report errors or request corrections by writing to editor@sunsetpost.org."
+          ]
+        },
+        {
+          "id": "conflicts",
+          "title": "Conflicts of interest",
+          "body": [
+            "Staff and contributors must tell an editor about personal, family, financial or professional ties that could affect their work or appear to do so. Editors reassign stories when necessary. We disclose relevant interests of directors, managers and journalists at the end of affected stories."
+          ]
+        },
+        {
+          "id": "board-conflicts",
+          "title": "Board conflict of interest policy",
+          "body": [
+            "Directors and officers sign annual disclosures and promptly report actual or potential conflicts to the board. They may answer factual questions on request, then leave deliberations and voting. Disinterested directors assess the conflict and decide whether the arrangement is fair, reasonable and in the nonprofit’s best interests. For a substantial financial interest, they consider alternatives. The minutes record disclosures, recusals and decisions."
+          ]
+        },
+        {
+          "id": "sources",
+          "title": "Anonymous sources",
+          "body": [
+            "We identify our sources whenever possible. Anonymity may be granted when justified by a legitimate concern for safety, privacy or retaliation and when the information serves a substantial public interest. The editor must approve such arrangements."
+          ]
+        },
+        {
+          "id": "advertising",
+          "title": "Advertising and sponsored content",
+          "body": [
+            "Advertising, sponsorship placements and paid promotional material are distinguished from independent editorial content. Sponsors receive no guarantee of coverage or favorable treatment."
+          ]
+        },
+        {
+          "id": "inclusion",
+          "title": "Inclusion and accessibility",
+          "body": [
+            "We seek to reflect the diversity of Sunset Park in our reporting, sources, contributors and community engagement. Publishing in English, Spanish and Chinese is central to making local information accessible to our neighbors."
+          ]
+        }
+      ]
+    },
+    "funding": {
+      "title": "Funding and Transparency",
+      "intro": "How readers support the Sunset Post and how we handle donations and sponsorships.",
+      "sections": [
+        {
+          "id": "support",
+          "title": "How we are funded",
+          "body": [
+            "Readers can support our work through donations to The Sunset Post, Inc. or a print subscription. Advertising and sponsorships are separate commercial arrangements. We accept grants only when we retain editorial control."
+          ]
+        },
+        {
+          "id": "donations",
+          "title": "Donor transparency",
+          "body": [
+            "We publicly identify individuals and organizations that contribute $5,000 or more in a calendar year. We do not accept publicly anonymous donations of $5,000 or more. Anonymous contributions are accepted only for general support and may not exceed 15% of total annual revenue. Donations do not grant a right to influence the news."
+          ]
+        },
+        {
+          "id": "government",
+          "title": "Government funding",
+          "body": [
+            "We may accept government funding provided it does not restrict our editorial independence or make financial support contingent upon favorable coverage. We disclose applicable government support and relevant conflicts."
+          ]
+        },
+        {
+          "id": "financials",
+          "title": "Major supporters and financial disclosures",
+          "body": [
+            "We are reviewing our 2026 donor list and financial records. For questions about donations or financial reports, contact editor@sunsetpost.org."
+          ]
+        }
+      ]
+    }
+  },
+  "es": {
+    "about": [
+      {
+        "id": "mission",
+        "title": "Nuestra misión",
+        "body": [
+          "Nuestra misión es informar y conectar a quienes viven y trabajan en Sunset Park mediante un periodismo comunitario accesible e independiente. Buscamos fortalecer la participación cívica, dar mayor visibilidad a las voces menos representadas, superar las barreras lingüísticas y ayudar a nuestros vecinos a comprender mejor los asuntos que afectan a su comunidad.",
+          "A través de talleres, mentorías y colaboraciones con escuelas y organizaciones locales, también apoyamos la formación de las próximas generaciones de periodistas y narradores comunitarios."
+        ]
+      },
+      {
+        "id": "organization",
+        "title": "Nuestra organización",
+        "body": [
+          "El Sunset Post es una publicación de The Sunset Post, Inc., una organización sin fines de lucro reconocida bajo la sección 501(c)(3) que dirige de forma independiente la redacción y las ediciones impresa y digital del periódico."
+        ]
+      },
+      {
+        "id": "team",
+        "title": "Equipo editorial y comunitario",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "Editor en jefe",
+            "bio": "Lorenzo Tijerina es vecino de Sunset Park, fundador y editor en jefe del Sunset Post. Creó el periódico para que los vecinos pudieran seguir las noticias locales y compartir historias en inglés, español y chino."
+          },
+          {
+            "name": "Charles Velasquez-Witosky",
+            "role": "Editor en español",
+            "bio": "Charles vive en Sunset Park y cubre las noticias del barrio para el Sunset Post. Edita nuestros artículos en español y orienta a nuevos colaboradores."
+          },
+          {
+            "name": "Jie E.",
+            "role": "Editora en chino",
+            "bio": "Jie E. cubre las noticias de Sunset Park para el Sunset Post y edita nuestros artículos en chino. Espera que sus reportajes ayuden a los vecinos a entenderse mejor."
+          },
+          {
+            "name": "Adriana Alba",
+            "role": "Directora de comunicaciones y relaciones comunitarias",
+            "bio": "Adriana dirige las actividades de vinculación con la comunidad y crea alianzas con organizaciones locales. Ayuda a los vecinos a encontrar formas de participar en el Sunset Post."
+          },
+          {
+            "name": "Willa Odefey",
+            "role": "Coordinadora del boletín y de recaudación de fondos",
+            "bio": "Willa prepara nuestro boletín y coordina campañas de recaudación de fondos que invitan a los lectores a apoyar el periodismo local."
+          }
+        ]
+      },
+      {
+        "id": "leadership",
+        "title": "Junta directiva",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "Presidente",
+            "bio": ""
+          },
+          {
+            "name": "Tania Barnes",
+            "role": "Secretaria",
+            "bio": "Tania Barnes vive en Sunset Park desde hace años y es subdirectora sénior de servicios de matrícula de posgrado en la Escuela de Posgrado de Artes y Ciencias de la Universidad de Nueva York."
+          },
+          {
+            "name": "Gregg Stankewicz",
+            "role": "Tesorero",
+            "bio": "Gregg Stankewicz es defensor público de jóvenes y vive con su familia en Sunset Park. También escribe «Slightly Sooty Salad», una columna sobre la recolección de plantas comestibles en el barrio."
+          }
+        ]
+      }
+    ],
+    "editorial-standards": {
+      "title": "Normas editoriales",
+      "intro": "Nuestras normas de independencia editorial, correcciones y conflictos de interés.",
+      "sections": [
+        {
+          "id": "independence",
+          "title": "Independencia editorial",
+          "body": [
+            "El Sunset Post está al servicio de las personas que viven y trabajan en Sunset Park. Nuestras decisiones editoriales se guían por el interés público y las necesidades de nuestra comunidad. Los donantes, anunciantes, patrocinadores, organizaciones colaboradoras y otras partes externas no determinan qué cubrimos, a quién entrevistamos ni qué publicamos. El apoyo financiero no otorga el derecho de revisar, aprobar o influir en nuestros reportajes. Podemos aceptar fondos para la cobertura de determinados temas, siempre que el Sunset Post conserve el pleno control editorial. Aceptar apoyo no implica respaldar a quien lo proporciona.",
+            "Incluimos estas condiciones en los acuerdos con donantes y entidades que nos otorgan subvenciones."
+          ]
+        },
+        {
+          "id": "accuracy",
+          "title": "Exactitud e imparcialidad",
+          "body": [
+            "Procuramos informar con exactitud, imparcialidad e independencia. Consultamos distintas fuentes, verificamos las afirmaciones de hecho, distinguimos los hechos comprobados de las alegaciones y ofrecemos a las personas u organizaciones objeto de críticas sustanciales una oportunidad razonable de responder. Trabajamos para conservar el sentido de nuestros reportajes y citas en inglés, español y chino."
+          ]
+        },
+        {
+          "id": "nonpartisanship",
+          "title": "Independencia partidista",
+          "body": [
+            "El Sunset Post no está afiliado a ningún partido político ni respalda a candidatos a cargos públicos. Nuestra cobertura informa sobre asuntos públicos sin promover resultados políticos o legislativos específicos. Acogemos distintas perspectivas mediante artículos de opinión y cartas al editor claramente identificados como tales."
+          ]
+        },
+        {
+          "id": "corrections",
+          "title": "Correcciones",
+          "body": [
+            "Cuando cometemos un error factual, procuramos corregirlo de manera oportuna y transparente. Las correcciones sustantivas de los artículos en línea se identificarán mediante una nota de corrección. Las correcciones de artículos impresos se publicarán en una edición posterior, según corresponda. Cuando un error afecte a varias versiones lingüísticas, revisaremos y corregiremos cada versión afectada. Los lectores pueden informar de errores o solicitar correcciones escribiendo a editor@sunsetpost.org."
+          ]
+        },
+        {
+          "id": "conflicts",
+          "title": "Conflictos de interés",
+          "body": [
+            "El equipo y quienes colaboran deben informar al editor de vínculos personales, familiares, económicos o profesionales que puedan afectar su trabajo o dar esa impresión. Reasignamos la cobertura cuando corresponde. Al final de cada artículo afectado revelamos los intereses pertinentes de directivos, responsables y periodistas."
+          ]
+        },
+        {
+          "id": "board-conflicts",
+          "title": "Política de conflictos de interés de la junta",
+          "body": [
+            "Los miembros de la junta y los directivos firman declaraciones anuales e informan sin demora a la junta de conflictos reales o posibles. Pueden responder preguntas de hecho si se les solicita y luego se retiran de la deliberación y la votación. Los miembros sin conflicto evalúan el caso y deciden si el acuerdo es justo, razonable y beneficioso para la organización. Si hay un interés económico sustancial, consideran alternativas. El acta recoge las declaraciones, las recusaciones y las decisiones."
+          ]
+        },
+        {
+          "id": "sources",
+          "title": "Fuentes anónimas",
+          "body": [
+            "Identificamos nuestras fuentes siempre que sea posible. Podemos conceder el anonimato cuando exista una preocupación legítima por la seguridad, la privacidad o posibles represalias, y cuando la información responda a un interés público sustancial. El editor debe aprobar estos acuerdos."
+          ]
+        },
+        {
+          "id": "advertising",
+          "title": "Publicidad y contenido patrocinado",
+          "body": [
+            "La publicidad, los espacios de patrocinio y el material promocional pagado se distinguen del contenido editorial independiente. Los patrocinadores no tienen garantía de cobertura ni de trato favorable."
+          ]
+        },
+        {
+          "id": "inclusion",
+          "title": "Inclusión y accesibilidad",
+          "body": [
+            "Buscamos reflejar la diversidad de Sunset Park en nuestros reportajes, fuentes, colaboradores y participación comunitaria. Publicar en inglés, español y chino es fundamental para que nuestros vecinos tengan acceso a la información local."
+          ]
+        }
+      ]
+    },
+    "funding": {
+      "title": "Financiamiento y transparencia",
+      "intro": "Cómo se financia el Sunset Post y cómo gestionamos donaciones y patrocinios.",
+      "sections": [
+        {
+          "id": "support",
+          "title": "Cómo nos financiamos",
+          "body": [
+            "Los lectores pueden apoyar nuestro trabajo con donaciones a The Sunset Post, Inc. o con una suscripción impresa. La publicidad y los patrocinios son acuerdos comerciales independientes. Solo aceptamos subvenciones si conservamos el control editorial."
+          ]
+        },
+        {
+          "id": "donations",
+          "title": "Transparencia de los donantes",
+          "body": [
+            "Identificamos públicamente a las personas y organizaciones que aportan $5,000 o más en un año calendario. No aceptamos donaciones de $5,000 o más cuya identidad se mantenga en el anonimato ante el público. Las contribuciones anónimas solo se aceptan para apoyo general y no pueden superar el 15% de los ingresos anuales totales. Las donaciones no otorgan el derecho de influir en las noticias."
+          ]
+        },
+        {
+          "id": "government",
+          "title": "Financiamiento público",
+          "body": [
+            "Podemos aceptar fondos gubernamentales siempre que no limiten nuestra independencia editorial ni condicionen el apoyo financiero a una cobertura favorable. Damos a conocer la ayuda gubernamental pertinente y los conflictos de interés relevantes."
+          ]
+        },
+        {
+          "id": "financials",
+          "title": "Principales donantes e información financiera",
+          "body": [
+            "Estamos revisando la lista de donantes y las cuentas de 2026. Para consultas sobre donaciones o informes financieros, escribe a editor@sunsetpost.org."
+          ]
+        }
+      ]
+    }
+  },
+  "zh": {
+    "about": [
+      {
+        "id": "mission",
+        "title": "我们的使命",
+        "body": [
+          "我们的使命是通过易于获取的独立社区新闻，让在 Sunset Park 生活和工作的人们了解本地信息，并加强彼此之间的联系。我们致力于促进公众参与社区事务，让较少受到关注的群体有更多发声机会，跨越语言障碍，帮助邻居更好地了解影响社区的各项议题。",
+          "我们还通过工作坊、指导培训以及与本地学校和组织的合作，支持下一代社区记者和新闻创作者的成长。"
+        ]
+      },
+      {
+        "id": "organization",
+        "title": "我们的组织",
+        "body": [
+          "Sunset Post 由非营利机构 The Sunset Post, Inc. 出版。该机构根据美国税法第 501(c)(3) 条获得免税资格，独立负责本报的编辑工作及纸质版和数字版的运营。"
+        ]
+      },
+      {
+        "id": "team",
+        "title": "编辑与社区团队",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "总编辑",
+            "bio": "Lorenzo Tijerina 是 Sunset Park 居民，也是 Sunset Post 的创办人兼总编辑。他创办这份报纸，希望邻居们能用英语、西班牙语和中文了解本地新闻、分享社区故事。"
+          },
+          {
+            "name": "Charles Velasquez-Witosky",
+            "role": "西班牙语编辑",
+            "bio": "Charles 住在 Sunset Park，为 Sunset Post 采访报道社区新闻。他还负责编辑西班牙语稿件，并指导新撰稿人。"
+          },
+          {
+            "name": "Jie E.",
+            "role": "中文编辑",
+            "bio": "Jie E. 为 Sunset Post 采访报道 Sunset Park 的社区新闻，并负责编辑中文稿件。她希望通过报道增进邻里之间的了解。"
+          },
+          {
+            "name": "Adriana Alba",
+            "role": "传播与社区联络总监",
+            "bio": "Adriana 负责社区联络，与当地机构建立合作关系，并帮助居民找到参与 Sunset Post 工作的方式。"
+          },
+          {
+            "name": "Willa Odefey",
+            "role": "电子通讯与筹款协调员",
+            "bio": "Willa 负责编写电子通讯，协调筹款活动，邀请读者支持本地新闻报道。"
+          }
+        ]
+      },
+      {
+        "id": "leadership",
+        "title": "董事会",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "董事会主席",
+            "bio": ""
+          },
+          {
+            "name": "Tania Barnes",
+            "role": "董事会秘书",
+            "bio": "Tania Barnes 在 Sunset Park 居住多年，现任纽约大学文理研究生院研究生入学服务部门高级助理主任。"
+          },
+          {
+            "name": "Gregg Stankewicz",
+            "role": "财务主管",
+            "bio": "Gregg Stankewicz 是一名为青少年提供辩护的公设辩护律师，与家人住在 Sunset Park。他还撰写专栏《Slightly Sooty Salad》，介绍如何在社区里采集可食用的植物。"
+          }
+        ]
+      }
+    ],
+    "editorial-standards": {
+      "title": "编辑准则",
+      "intro": "我们的编辑独立、更正和利益冲突政策。",
+      "sections": [
+        {
+          "id": "independence",
+          "title": "编辑独立性",
+          "body": [
+            "Sunset Post 服务于在 Sunset Park 生活和工作的人们。我们的编辑决定以公共利益和社区需求为依据。捐赠者、广告商、赞助方、社区合作伙伴及其他外部人士无权决定我们报道什么、采访谁或发布什么内容。提供资金支持并不意味着有权审阅、批准或影响我们的报道。我们可以接受用于报道特定主题的资助，但 Sunset Post 必须保留完整的编辑自主权。接受资助不意味着认同或支持资助方。",
+            "我们在资助和捐赠协议中列明这些条款。"
+          ]
+        },
+        {
+          "id": "accuracy",
+          "title": "准确与公正",
+          "body": [
+            "我们努力做到报道准确、公正、独立。我们向多个消息来源了解情况，核实事实性陈述，区分已证实的事实与指称，并给予受到重大批评的个人或机构合理的回应机会。我们努力确保英语、西班牙语和中文版本的报道及引语保持原意。"
+          ]
+        },
+        {
+          "id": "nonpartisanship",
+          "title": "非党派立场",
+          "body": [
+            "Sunset Post 不隶属于任何政党，也不支持任何公职候选人。我们的报道旨在向读者提供有关公共事务的信息，而不推动特定的政治或立法结果。我们欢迎不同观点，并通过明确标注的评论文章和读者来信予以呈现。"
+          ]
+        },
+        {
+          "id": "corrections",
+          "title": "更正",
+          "body": [
+            "如发现事实错误，我们将尽力及时、透明地予以更正。网络文章中的实质性更正将附上更正说明；纸质报纸中的错误将在适当情况下于后续期次刊登更正。如果某项错误影响多个语言版本，我们将审查并更正所有受影响的版本。读者可发送电子邮件至 editor@sunsetpost.org 反馈错误或提出更正请求。"
+          ]
+        },
+        {
+          "id": "conflicts",
+          "title": "利益冲突",
+          "body": [
+            "员工和撰稿人须向编辑申报可能影响工作或让人产生这种印象的个人、家庭、经济或职业关系。必要时编辑会重新分配报道任务。我们在相关文章末尾披露董事、管理人员及记者的相关利益。"
+          ]
+        },
+        {
+          "id": "board-conflicts",
+          "title": "董事会利益冲突政策",
+          "body": [
+            "董事和高级管理人员须每年签署申报表，并及时向董事会报告实际或潜在的利益冲突。他们可应要求回答事实性问题，随后须回避讨论和表决。无利益冲突的董事评估冲突并决定有关安排是否公平、合理且符合机构的最佳利益。如涉及重大经济利益，还须考虑其他方案。会议记录须载明申报、回避和决定。"
+          ]
+        },
+        {
+          "id": "sources",
+          "title": "匿名消息来源",
+          "body": [
+            "我们会尽可能公开消息来源的身份。如果消息来源在安全、隐私或遭受报复方面存在正当顾虑，且相关信息具有重大公共利益，我们可以同意对其身份保密。此类安排必须得到编辑批准。"
+          ]
+        },
+        {
+          "id": "advertising",
+          "title": "广告与赞助内容",
+          "body": [
+            "广告、赞助展示和付费宣传内容与独立编辑内容明确区分。赞助方不会因此获得报道机会或有利报道的保证。"
+          ]
+        },
+        {
+          "id": "inclusion",
+          "title": "包容性与信息可及性",
+          "body": [
+            "我们力求在报道、消息来源、撰稿团队和社区参与方面体现 Sunset Park 的多元性。使用英语、西班牙语和中文发布内容，是让邻居能够获取本地信息的关键。"
+          ]
+        }
+      ]
+    },
+    "funding": {
+      "title": "资金来源与透明度",
+      "intro": "了解 Sunset Post 的资金来源以及我们如何处理捐赠和赞助。",
+      "sections": [
+        {
+          "id": "support",
+          "title": "资金来源",
+          "body": [
+            "读者可以向 The Sunset Post, Inc. 捐款或订阅纸质报纸来支持我们的工作。广告和赞助属于单独的商业安排。我们仅在保留编辑自主权的情况下接受资助。"
+          ]
+        },
+        {
+          "id": "donations",
+          "title": "捐赠透明度",
+          "body": [
+            "我们公开在一个公历年度内捐赠总额达到或超过 5,000 美元的个人和组织的名称。我们不接受金额达到或超过 5,000 美元且要求对公众隐瞒捐赠者身份的捐款。匿名捐款仅可用于一般性支持，且不得超过全年总收入的 15%。捐款不赋予影响新闻报道的权利。"
+          ]
+        },
+        {
+          "id": "government",
+          "title": "政府资助",
+          "body": [
+            "我们可以接受不限制编辑独立性、也不以有利报道作为资助条件的政府资金。我们会披露相关政府资助和利益冲突。"
+          ]
+        },
+        {
+          "id": "financials",
+          "title": "主要捐赠者及财务信息",
+          "body": [
+            "我们正在核对 2026 年的捐赠者名单和财务记录。如需咨询捐赠或财务报告，请联系 editor@sunsetpost.org。"
+          ]
+        }
+      ]
+    }
+  }
+}
