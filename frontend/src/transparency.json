@@ -168,9 +168,19 @@
         },
         {
           "id": "financials",
-          "title": "Major supporters and financial disclosures",
+          "title": "Preliminary 2026 financial summary",
           "body": [
-            "We are reviewing our 2026 donor list and financial records. For questions about donations or financial reports, contact editor@sunsetpost.org."
+            "Through December 30, The Sunset Post, Inc. recorded approximately $6,930 in receipts and $3,872 in payments and processing fees. These unaudited figures cover the nonprofit only and are subject to final cash reconciliation.",
+            "The records reviewed through December 30 show no employee salaries or executive compensation paid by the nonprofit and no donor who contributed $5,000 or more in total."
+          ]
+        },
+        {
+          "id": "budget",
+          "title": "2027 operating budget",
+          "body": [
+            "We estimate $58,800 in core expenses, including $26,400 for writers, photographers and other contributors, $25,200 for printing and distribution, and $7,200 for technology, administration and outreach. We also plan to set aside $2,940 as a reserve.",
+            "Subject to funding and approval, the proposed budget includes up to $24,000 for the editor in chief, $5,200 for a two-month fellowship and $4,380 for related employer costs. The full plan totals $95,320, including the reserve.",
+            "For questions about our finances, contact editor@sunsetpost.org."
           ]
         }
       ]
@@ -345,9 +355,19 @@
         },
         {
           "id": "financials",
-          "title": "Principales donantes e información financiera",
+          "title": "Resumen financiero preliminar de 2026",
           "body": [
-            "Estamos revisando la lista de donantes y las cuentas de 2026. Para consultas sobre donaciones o informes financieros, escribe a editor@sunsetpost.org."
+            "Hasta el 30 de diciembre, The Sunset Post, Inc. registró aproximadamente $6,930 en ingresos y $3,872 en pagos y comisiones de procesamiento. Estas cifras sin auditar corresponden únicamente a la organización sin fines de lucro y están sujetas a la conciliación final del efectivo.",
+            "Según los registros revisados hasta el 30 de diciembre, la organización no pagó salarios a empleados ni remuneraciones a ejecutivos. Ningún donante aportó un total de $5,000 o más."
+          ]
+        },
+        {
+          "id": "budget",
+          "title": "Presupuesto operativo de 2027",
+          "body": [
+            "Estimamos $58,800 en gastos básicos, incluidos $26,400 para redactores, fotógrafos y otros colaboradores, $25,200 para impresión y distribución y $7,200 para tecnología, administración y vinculación comunitaria. También prevemos reservar $2,940 para imprevistos.",
+            "Sujeto a la disponibilidad de fondos y a su aprobación, el presupuesto propuesto incluye hasta $24,000 para el editor en jefe, $5,200 para una beca de dos meses y $4,380 para los gastos asociados que corresponden al empleador. El total previsto, incluida la reserva, es de $95,320.",
+            "Para consultas sobre nuestras finanzas, escribe a editor@sunsetpost.org."
           ]
         }
       ]
@@ -522,9 +542,19 @@
         },
         {
           "id": "financials",
-          "title": "主要捐赠者及财务信息",
+          "title": "2026 年初步财务摘要",
           "body": [
-            "我们正在核对 2026 年的捐赠者名单和财务记录。如需咨询捐赠或财务报告，请联系 editor@sunsetpost.org。"
+            "截至 12 月 30 日，The Sunset Post, Inc. 记录的收入约为 6,930 美元，付款和手续费共约 3,872 美元。这些未经审计的数据仅涵盖非营利机构的收支，现金账目仍待最终核对。",
+            "截至 12 月 30 日，已核查的记录中没有该机构向员工支付工资或向高管支付报酬的记录，也没有个人或机构累计捐款达到或超过 5,000 美元。"
+          ]
+        },
+        {
+          "id": "budget",
+          "title": "2027 年运营预算",
+          "body": [
+            "预计基本开支为 58,800 美元，其中撰稿人、摄影师及其他合作者的报酬为 26,400 美元，印刷与发行费用为 25,200 美元，技术、行政及社区联络费用为 7,200 美元。另计划预留 2,940 美元作为应急储备。",
+            "如资金到位并获批准，拟议预算还包括最高 24,000 美元的总编辑薪酬、5,200 美元的两个月新闻人才培养项目津贴以及 4,380 美元的相关雇主费用。含应急储备在内的预算总额为 95,320 美元。",
+            "如有财务方面的问题，请联系 editor@sunsetpost.org。"
           ]
         }
       ]
