@@ -1,3 +1,4 @@
+const transparency = require('../src/transparency.json');
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
@@ -258,9 +259,16 @@ function homeBody(lang, stories) {
 }
 
 function staticPageBody(lang, page, locales) {
+  const policy = transparency[lang][page];
+  const renderSections = sections => sections.map(({ id, title, body }) =>
+    `<section id="${id}"><h2>${escapeHtml(title)}</h2>${body.map(text => `<p>${escapeHtml(text)}</p>`).join('')}</section>`
+  ).join('');
+  if (policy?.sections) {
+    return `<main data-seo-prerender="true"><h1>${escapeHtml(policy.title)}</h1>${renderSections(policy.sections)}</main>`;
+  }
   if (page === 'about') {
     const copy = locales[lang]?.about_page || {};
-    return `<main data-seo-prerender="true"><h1>${escapeHtml(copy.title || PAGE_COPY[lang].about[0])}</h1>${['intro','bio','recognition','origin','team','get_involved'].map((key) => copy[key] ? `<p>${escapeHtml(copy[key])}</p>` : '').join('')}</main>`;
+    return `<main data-seo-prerender="true"><h1>${escapeHtml(copy.title || PAGE_COPY[lang].about[0])}</h1>${['intro','bio','recognition','origin','team','get_involved'].map((key) => copy[key] ? `<p>${escapeHtml(copy[key])}</p>` : '').join('')}${renderSections(policy)}</main>`;
   }
   if (page === 'contact') {
     const copy = locales[lang]?.contact_page || {};
@@ -321,8 +329,8 @@ async function main() {
     }, homeBody(lang, stories)));
     written += 1;
 
-    for (const page of ['about', 'contact', 'classifieds', ...Object.keys(locales[lang].inquiry_pages.pages)]) {
-      const inquiry = locales[lang].inquiry_pages.pages[page];
+    for (const page of ['about', 'editorial-standards', 'funding', 'contact', ...Object.keys(locales[lang].inquiry_pages.pages)]) {
+      const inquiry = locales[lang].inquiry_pages.pages[page] || (page !== "about" && transparency[lang][page]);
       const [title, description] = inquiry
         ? [`${inquiry.title} | The Sunset Post`, inquiry.intro]
         : PAGE_COPY[lang][page];

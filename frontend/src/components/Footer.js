@@ -5,10 +5,13 @@ import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { logout } from "../features/auth/authSlice";
 import { INQUIRY_PATHS } from "./inquiryPages";
+import transparency from "../transparency.json";
 import "./Footer.css";
 
 const Footer = () => {
   const { t, i18n } = useTranslation();
+  const lang = (i18n.resolvedLanguage || i18n.language || "en").split("-")[0];
+  const policies = transparency[lang] || transparency.en;
   const dispatch = useDispatch();
 
   const sectionsState = useSelector((state) => state.sections.items);
@@ -52,6 +55,9 @@ const Footer = () => {
             <li>
               <Link to={`/${i18n.language}/about`}>{t("about")}</Link>
             </li>
+            {["editorial-standards", "funding"].map(path => (
+              <li key={path}><Link to={`/${lang}/${path}/`}>{policies[path].title}</Link></li>
+            ))}
             <li>
               <Link to={`/${i18n.language}/contact`}>{t("contact")}</Link>
             </li>

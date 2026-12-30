@@ -1,5 +1,6 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
+import { PolicyLinks, Sections } from "./Transparency";
 import "./About.css";
 
 const DAVID_PRIZE_URL = "https://thedavidprize.org/finalists/lorenzo-tijerina/";
@@ -12,6 +13,7 @@ const About = () => {
     <div className="about-page">
       <h1>{t("about_page.title")}</h1>
       <p>{t("about_page.intro")}</p>
+      <PolicyLinks />
       <p>{t("about_page.bio")}</p>
       <p>
         {t("about_page.recognition")} {t("about_page.david_prize_before")}
@@ -22,6 +24,7 @@ const About = () => {
       </p>
       <p>{t("about_page.origin")}</p>
       <p>{t("about_page.team")}</p>
+      <Sections />
       <h2>{t("about_page.get_involved_title")}</h2>
       <p>{t("about_page.get_involved")}</p>
       <p>

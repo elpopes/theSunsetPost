@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet";
 import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { normalizeSeoLanguage } from "./SeoHead";
+import transparency from "../transparency.json";
 import { INQUIRY_PATHS } from "./inquiryPages";
 
 const SITE_URL = "https://www.sunsetpost.org";
@@ -83,6 +84,10 @@ const GlobalSeo = () => {
   } else if (path === "/about") {
     title = copy.aboutTitle;
     description = copy.aboutDescription;
+  } else if (path === "/editorial-standards" || path === "/funding") {
+    const policy = transparency[language][path.slice(1)];
+    title = `${policy.title} | The Sunset Post`;
+    description = policy.intro;
   } else if (path === "/contact") {
     title = copy.contactTitle;
     description = copy.contactDescription;
