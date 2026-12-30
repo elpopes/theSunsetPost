@@ -17,6 +17,38 @@
         ]
       },
       {
+        "id": "team",
+        "title": "Editorial and community team",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "Editor in Chief",
+            "bio": "Lorenzo Tijerina is a Sunset Park resident and the founder and editor in chief of the Sunset Post. He started the paper to help neighbors follow local news and share stories in English, Spanish and Chinese."
+          },
+          {
+            "name": "Charles Velasquez-Witosky",
+            "role": "Spanish-Language Editor",
+            "bio": "Charles edits our Spanish-language coverage and mentors new writers reporting on Sunset Park."
+          },
+          {
+            "name": "Jie E.",
+            "role": "Chinese-Language Editor",
+            "bio": "Jie E. edits our Chinese-language coverage and reports on issues affecting Sunset Park residents."
+          },
+          {
+            "name": "Adriana Alba",
+            "role": "Communications and Community Director",
+            "bio": "Adriana connects the Sunset Post with neighbors and local organizations and helps shape how we share our work."
+          },
+          {
+            "name": "Willa Odefey",
+            "role": "Newsletter and Fundraising Coordinator",
+            "bio": "Willa puts together our newsletter and coordinates fundraising campaigns that invite readers to support local reporting."
+          }
+        ]
+      },
+      {
         "id": "leadership",
         "title": "Board of directors",
         "body": [],
@@ -24,7 +56,7 @@
           {
             "name": "Lorenzo Tijerina",
             "role": "President",
-            "bio": "Lorenzo Tijerina is a Sunset Park resident and the founder and editor in chief of the Sunset Post. He started the paper to help neighbors follow local news and share stories in English, Spanish and Chinese."
+            "bio": ""
           },
           {
             "name": "Tania Barnes",
@@ -162,6 +194,38 @@
         ]
       },
       {
+        "id": "team",
+        "title": "Equipo editorial y comunitario",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "Editor en jefe",
+            "bio": "Lorenzo Tijerina es vecino de Sunset Park, fundador y editor en jefe del Sunset Post. Creó el periódico para que los vecinos pudieran seguir las noticias locales y compartir historias en inglés, español y chino."
+          },
+          {
+            "name": "Charles Velasquez-Witosky",
+            "role": "Editor en español",
+            "bio": "Charles edita nuestros artículos en español y orienta a quienes comienzan a cubrir las noticias de Sunset Park."
+          },
+          {
+            "name": "Jie E.",
+            "role": "Editora en chino",
+            "bio": "Jie E. edita nuestros artículos en chino y cubre temas que afectan a los vecinos de Sunset Park."
+          },
+          {
+            "name": "Adriana Alba",
+            "role": "Directora de comunicaciones y relaciones comunitarias",
+            "bio": "Adriana conecta al Sunset Post con vecinos y organizaciones locales y ayuda a definir cómo compartimos nuestro trabajo."
+          },
+          {
+            "name": "Willa Odefey",
+            "role": "Coordinadora del boletín y de recaudación de fondos",
+            "bio": "Willa prepara nuestro boletín y coordina campañas de recaudación de fondos que invitan a los lectores a apoyar el periodismo local."
+          }
+        ]
+      },
+      {
         "id": "leadership",
         "title": "Junta directiva",
         "body": [],
@@ -169,7 +233,7 @@
           {
             "name": "Lorenzo Tijerina",
             "role": "Presidente",
-            "bio": "Lorenzo Tijerina es vecino de Sunset Park, fundador y editor en jefe del Sunset Post. Creó el periódico para que los vecinos pudieran seguir las noticias locales y compartir historias en inglés, español y chino."
+            "bio": ""
           },
           {
             "name": "Tania Barnes",
@@ -307,6 +371,38 @@
         ]
       },
       {
+        "id": "team",
+        "title": "编辑与社区团队",
+        "body": [],
+        "people": [
+          {
+            "name": "Lorenzo Tijerina",
+            "role": "总编辑",
+            "bio": "Lorenzo Tijerina 是 Sunset Park 居民，也是 Sunset Post 的创办人兼总编辑。他创办这份报纸，希望邻居们能用英语、西班牙语和中文了解本地新闻、分享社区故事。"
+          },
+          {
+            "name": "Charles Velasquez-Witosky",
+            "role": "西班牙语编辑",
+            "bio": "Charles 负责编辑西班牙语报道，并指导刚开始采访 Sunset Park 社区新闻的撰稿人。"
+          },
+          {
+            "name": "Jie E.",
+            "role": "中文编辑",
+            "bio": "Jie E. 负责编辑中文稿件，也采访报道与 Sunset Park 居民生活息息相关的议题。"
+          },
+          {
+            "name": "Adriana Alba",
+            "role": "传播与社区联络总监",
+            "bio": "Adriana 负责与社区居民和当地机构联络，并参与策划如何向读者介绍本报的工作。"
+          },
+          {
+            "name": "Willa Odefey",
+            "role": "电子通讯与筹款协调员",
+            "bio": "Willa 负责编写电子通讯，协调筹款活动，邀请读者支持本地新闻报道。"
+          }
+        ]
+      },
+      {
         "id": "leadership",
         "title": "董事会",
         "body": [],
@@ -314,7 +410,7 @@
           {
             "name": "Lorenzo Tijerina",
             "role": "董事会主席",
-            "bio": "Lorenzo Tijerina 是 Sunset Park 居民，也是 Sunset Post 的创办人兼总编辑。他创办这份报纸，希望邻居们能用英语、西班牙语和中文了解本地新闻、分享社区故事。"
+            "bio": ""
           },
           {
             "name": "Tania Barnes",

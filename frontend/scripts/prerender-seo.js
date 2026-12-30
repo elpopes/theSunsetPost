@@ -258,13 +258,11 @@ function homeBody(lang, stories) {
   return `<main class="stories-list" data-seo-prerender="true"><h1>${escapeHtml(copy.heading)}</h1><p>${escapeHtml(copy.intro)}</p><h2>${escapeHtml(copy.latest)}</h2><ul>${links}</ul></main>`;
 }
 
-function staticPageBody(lang, page, locales, authors = []) {
+function staticPageBody(lang, page, locales) {
   const policy = transparency[lang][page];
-  const profiles = (people = []) => people.map(({ name, role, bio }) => {
-    const photo = authors.find(author => author.name === name)?.image_url;
-    const portrait = photo ? `<img src="${escapeHtml(photo)}" alt="" loading="lazy" />` : '';
-    return `<article class="board-profile">${portrait}<div><h3>${escapeHtml(name)}</h3><strong>${escapeHtml(role)}</strong><p>${escapeHtml(bio)}</p></div></article>`;
-  }).join('');
+  const profiles = (people = []) => people.map(({ name, role, bio }) =>
+    `<article class="about-profile"><h3>${escapeHtml(name)}</h3><strong>${escapeHtml(role)}</strong>${bio ? `<p>${escapeHtml(bio)}</p>` : ''}</article>`
+  ).join('');
   const renderSections = sections => sections.map(({ id, title, body, people }) =>
     `<section id="${id}"><h2>${escapeHtml(title)}</h2>${profiles(people)}${body.map(text => `<p>${escapeHtml(text)}</p>`).join('')}</section>`
   ).join('');
@@ -344,7 +342,7 @@ async function main() {
         canonical: routeUrl(lang, page),
         alternates: alternatesForPath(page),
         jsonLd: [ORG_SCHEMA],
-      }, staticPageBody(lang, page, locales, authors)));
+      }, staticPageBody(lang, page, locales)));
       written += 1;
     }
 

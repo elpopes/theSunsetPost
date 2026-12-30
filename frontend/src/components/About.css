@@ -60,34 +60,15 @@
   scroll-margin-top: 9rem;
 }
 
-.board-profile {
+.about-profile {
   border-top: 1px solid #aaa;
   padding: 1.25rem 0;
-  display: flex;
-  gap: 1.25rem;
-  align-items: flex-start;
 }
 
-.board-profile img {
-  width: clamp(76px, 18vw, 124px);
-  aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center 30%;
-  border-radius: 50%;
-}
-
-.board-profile h3, .board-profile p {
+.about-profile h3 {
   margin: 0 0 0.4rem;
 }
 
-.board-profile strong {
-  display: block;
-  margin-bottom: 0.6rem;
-}
-
-@media (max-width: 480px) {
-  .board-profile {
-    flex-direction: column;
-    gap: 0.65rem;
-  }
+.about-profile p {
+  margin: 0.6rem 0 0;
 }
