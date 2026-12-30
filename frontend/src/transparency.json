@@ -168,9 +168,19 @@
         },
         {
           "id": "financials",
-          "title": "Major supporters and financial disclosures",
+          "title": "Preliminary 2026 financial summary",
           "body": [
-            "We are reviewing our 2026 donor list and financial records. For questions about donations or financial reports, contact editor@sunsetpost.org."
+            "Through December 30, The Sunset Post, Inc. recorded approximately $6,930 in receipts and $3,872 in payments and processing fees.",
+            "In 2026, the organization paid no employee salaries and received no individual or institutional contributions of $5,000 or more."
+          ]
+        },
+        {
+          "id": "budget",
+          "title": "Proposed 2027 operating budget",
+          "body": [
+            "In December 2026, The Sunset Post, Inc. took over publication of the newspaper. The January 2027 issue was the first for which the nonprofit covered printing costs.",
+            "For our first full year as publisher, we propose a budget of $95,320. It covers reporting, editing, photography, printing, distribution and day-to-day operations. It also includes funding for a journalism fellowship.",
+            "For questions about our finances, contact editor@sunsetpost.org."
           ]
         }
       ]
@@ -345,9 +355,19 @@
         },
         {
           "id": "financials",
-          "title": "Principales donantes e información financiera",
+          "title": "Resumen financiero preliminar de 2026",
           "body": [
-            "Estamos revisando la lista de donantes y las cuentas de 2026. Para consultas sobre donaciones o informes financieros, escribe a editor@sunsetpost.org."
+            "Hasta el 30 de diciembre, The Sunset Post, Inc. registró aproximadamente $6,930 en ingresos y $3,872 en pagos y comisiones de procesamiento.",
+            "En 2026, la organización no pagó salarios a empleados ni recibió aportes de $5,000 o más de ninguna persona o institución."
+          ]
+        },
+        {
+          "id": "budget",
+          "title": "Propuesta de presupuesto operativo para 2027",
+          "body": [
+            "En diciembre de 2026, The Sunset Post, Inc. se hizo cargo de la publicación del periódico. La edición de enero de 2027 fue la primera cuyos gastos de impresión cubrió la organización sin fines de lucro.",
+            "Para nuestro primer año completo a cargo del periódico, proponemos un presupuesto de $95,320. Cubre los gastos de reportería, edición, fotografía, impresión, distribución y funcionamiento diario del periódico. También incluye fondos para una beca de periodismo.",
+            "Para consultas sobre nuestras finanzas, escribe a editor@sunsetpost.org."
           ]
         }
       ]
@@ -522,9 +542,19 @@
         },
         {
           "id": "financials",
-          "title": "主要捐赠者及财务信息",
+          "title": "2026 年初步财务摘要",
           "body": [
-            "我们正在核对 2026 年的捐赠者名单和财务记录。如需咨询捐赠或财务报告，请联系 editor@sunsetpost.org。"
+            "截至 12 月 30 日，The Sunset Post, Inc. 记录的收入约为 6,930 美元，付款和手续费共约 3,872 美元。",
+            "2026 年，本机构未向员工支付薪资，也没有任何个人或机构的捐款总额达到或超过 5,000 美元。"
+          ]
+        },
+        {
+          "id": "budget",
+          "title": "2027 年运营预算草案",
+          "body": [
+            "2026 年 12 月，非营利机构 The Sunset Post, Inc. 接手了本报的出版工作。2027 年 1 月刊是该机构首次承担印刷费用的一期。",
+            "2027 年是该机构接手出版工作的首个完整年度，拟议预算总额为 95,320 美元，涵盖采访、编辑、摄影、印刷、发行和日常运营费用。预算还包括新闻人才培养项目经费。",
+            "如有财务方面的问题，请联系 editor@sunsetpost.org。"
           ]
         }
       ]
